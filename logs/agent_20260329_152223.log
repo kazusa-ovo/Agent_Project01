@@ -1,0 +1,17 @@
+2026-03-29 15:22:23,956 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-29 15:22:23,956 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 给我生成我的使用报告
+2026-03-29 15:22:25,526 - agent - INFO - middleware.py:18 - [tool monitor]执行工具：get_user_id
+2026-03-29 15:22:25,526 - agent - INFO - middleware.py:19 - [tool monitor]传入参数：{}
+2026-03-29 15:22:25,527 - agent - INFO - middleware.py:23 - [tool monitor]工具get_user_id调用成功
+2026-03-29 15:22:25,528 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-29 15:22:25,528 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1007
+2026-03-29 15:22:26,716 - agent - INFO - middleware.py:18 - [tool monitor]执行工具：get_current_month
+2026-03-29 15:22:26,716 - agent - INFO - middleware.py:19 - [tool monitor]传入参数：{}
+2026-03-29 15:22:26,717 - agent - INFO - middleware.py:23 - [tool monitor]工具get_current_month调用成功
+2026-03-29 15:22:26,719 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-29 15:22:26,719 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-10
+2026-03-29 15:22:27,917 - agent - INFO - middleware.py:18 - [tool monitor]执行工具：fetch_external_data
+2026-03-29 15:22:27,918 - agent - INFO - middleware.py:19 - [tool monitor]传入参数：{'user_id': '1007', 'month': '2025-10'}
+2026-03-29 15:22:27,919 - agent - INFO - middleware.py:23 - [tool monitor]工具fetch_external_data调用成功
+2026-03-29 15:22:27,920 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-29 15:22:27,920 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {"特征": "55㎡一居 | 独居 | 复合地板", "效率": "覆盖率:91%\\n日均清扫:37㎡\\n沿边清扫无死角", "耗材": "滤网寿命:剩余60天\\n尘盒清理:每5天", "对比": "清洁效率优于75%小户型用户"}

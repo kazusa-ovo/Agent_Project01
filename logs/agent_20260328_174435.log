@@ -1,0 +1,31 @@
+2026-03-28 17:44:36,137 - agent - ERROR - vector_store.py:94 - [加载知识库] 文件D:\Agent_Project01\data\扫地机器人100问.pdf内容加载失败，错误信息：`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "D:\Anaconda\envs\Agent_Project01\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Agent_Project01\rag\vector_store.py", line 75, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Agent_Project01\rag\vector_store.py", line 56, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Agent_Project01\utils\file_handler.py", line 50, in pdf_loader
+    return PyPDFLoader(file_path,password=password).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\envs\Agent_Project01\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\envs\Agent_Project01\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\Anaconda\envs\Agent_Project01\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-03-28 17:44:40,740 - agent - INFO - vector_store.py:91 - [加载知识库] 文件D:\Agent_Project01\data\扫地机器人100问2.txt内容加载成功
+2026-03-28 17:44:43,626 - agent - INFO - vector_store.py:91 - [加载知识库] 文件D:\Agent_Project01\data\扫拖一体机器人100问.txt内容加载成功
+2026-03-28 17:44:49,555 - agent - INFO - vector_store.py:91 - [加载知识库] 文件D:\Agent_Project01\data\故障排除.txt内容加载成功
+2026-03-28 17:44:53,491 - agent - INFO - vector_store.py:91 - [加载知识库] 文件D:\Agent_Project01\data\维护保养.txt内容加载成功
+2026-03-28 17:44:57,105 - agent - INFO - vector_store.py:91 - [加载知识库] 文件D:\Agent_Project01\data\选购指南.txt内容加载成功

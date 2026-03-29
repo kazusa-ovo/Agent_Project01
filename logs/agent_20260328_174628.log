@@ -1,0 +1,6 @@
+2026-03-28 17:46:32,323 - agent - INFO - vector_store.py:91 - [加载知识库] 文件D:\Agent_Project01\data\扫地机器人100问.pdf内容加载成功
+2026-03-28 17:46:32,324 - agent - INFO - vector_store.py:71 - [加载知识库] 文件D:\Agent_Project01\data\扫地机器人100问2.txt已处理过，跳过
+2026-03-28 17:46:33,601 - agent - INFO - vector_store.py:91 - [加载知识库] 文件D:\Agent_Project01\data\扫拖一体机器人100问.txt内容加载成功
+2026-03-28 17:46:35,377 - agent - INFO - vector_store.py:91 - [加载知识库] 文件D:\Agent_Project01\data\故障排除.txt内容加载成功
+2026-03-28 17:46:36,804 - agent - INFO - vector_store.py:91 - [加载知识库] 文件D:\Agent_Project01\data\维护保养.txt内容加载成功
+2026-03-28 17:46:38,004 - agent - INFO - vector_store.py:91 - [加载知识库] 文件D:\Agent_Project01\data\选购指南.txt内容加载成功

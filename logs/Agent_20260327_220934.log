@@ -1,0 +1,4 @@
+2026-03-27 22:09:34,519 - Agent - INFO - logger_handler.py:49 - this is a test of info logging
+2026-03-27 22:09:34,519 - Agent - DEBUG - logger_handler.py:50 - this is a test of debugging
+2026-03-27 22:09:34,519 - Agent - WARNING - logger_handler.py:51 - this is a test of warning logging
+2026-03-27 22:09:34,519 - Agent - ERROR - logger_handler.py:52 - this is a test of error logging
